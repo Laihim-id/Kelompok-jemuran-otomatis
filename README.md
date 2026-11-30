@@ -1,6 +1,6 @@
 # Jemuran Otomatis Sensor Hujan
 
-Proyek jemuran otomatis menggunakan Arduino Uno, sensor hujan YL-83, dan motor servo. Sensor membaca kondisi pada permukaan pendeteksi hujan, lalu servo menggerakkan mekanisme jemuran sesuai nilai sensor.
+Proyek jemuran otomatis menggunakan Arduino Uno, sensor hujan YL-83, dan motor servo. Sensor membaca kondisi pada permukaan pendeteksi hujan, lalu servo menggerakkan mekanisme jemuran.
 
 ## Struktur Repository
 
@@ -13,7 +13,8 @@ Kelompok-jemuran-otomatis/
 ├── dokumentasi/
 │   ├── tampak_depan.jpg
 │   ├── kondisi_cerah.jpg
-│   └── kondisi_hujan.jpg
+│   ├── kondisi_hujan.jpg
+│   └── simulasi_hujan.webp
 └── README.md
 ```
 
@@ -38,6 +39,9 @@ Kelompok-jemuran-otomatis/
 
 ### Kondisi hujan
 ![Kondisi hujan](dokumentasi/kondisi_hujan.jpg)
+
+### Simulasi hujan pada sensor
+![Simulasi hujan pada sensor jemuran otomatis](dokumentasi/simulasi_hujan.webp)
 
 ## Program
 
